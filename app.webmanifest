@@ -1,0 +1,5 @@
+{
+  "name": "Fall Damage", "short_name": "Fall Damage", "description": "Fall damage hurts the planet, not you. Hit it hard, avoid anything soft. Free in your browser.",
+  "id": "/fall-damage/", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1c1230", "theme_color": "#1c1230", "categories": ["games"],
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }, { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }]
+}
